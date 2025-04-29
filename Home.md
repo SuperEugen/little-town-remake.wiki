@@ -1,4 +1,4 @@
-# Welcome to the little-town-remake wiki!
+# Little Town Remake Wiki
 
 ## Godot
 
@@ -6,9 +6,17 @@
 
 ### Dialogue Manager 3
 
+### QuestSystem 2
+
+### Godot State Charts
+
 ## GameMaker
 
-## GitHub (incl. Project and Wiki)
+## GitHub
+
+### Project
+
+### Wiki
 
 ## Moho
 
