@@ -1,1 +1,1 @@
-[Kanban Board](https://github.com/users/SuperEugen/projects/1) [Repo](https://github.com/SuperEugen/little-town-remake)
+[Kanban Board](https://github.com/users/SuperEugen/projects/1) [Repo](https://github.com/SuperEugen/little-town-remake) [YouTube](https://www.youtube.com/@SuperEugen)
