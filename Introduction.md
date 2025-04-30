@@ -1,4 +1,4 @@
-# Little Town Remake Wiki
+# Tools
 
 ## Godot
 
