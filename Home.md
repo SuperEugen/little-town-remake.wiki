@@ -40,6 +40,8 @@ Since I love animation I want to try to create all player animations with my exi
 
 ## Other Tools
 
+### Xcode (Apple Developer)
+
 ### imgur
 
 ### EZAudioCut
