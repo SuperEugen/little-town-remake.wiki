@@ -8,16 +8,6 @@ Since I love animation I want to try to create all player animations with my exi
 
 # Tools Used
 
-## Godot
-
-### ToDo Manager
-
-### Dialogue Manager 3
-
-### QuestSystem 2
-
-### Godot State Charts
-
 ## GameMaker
 
 ## GitHub
