@@ -5,35 +5,3 @@ Here I describe my workflow as a hobbyist and solo developer to create a compute
 I work on a Mac.
 
 Since I love animation I want to try to create all player animations with my existing software. So the whole project is about programming, drawing, animating and some good practices for work organisation.
-
-# Tools Used
-
-## GameMaker
-
-## GitHub
-
-### Project
-
-### Time tracking
-
-### Wiki
-
-## Moho
-
-### Bitmap vs Vector
-
-### Frame by Frame animation
-
-### Motion Graphics
-
-### Skeletal or Bone animation
-
-## Other Tools
-
-### Xcode and keychain access
-
-### imgur
-
-### EZAudioCut
-
-### GarageBand
