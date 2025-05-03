@@ -38,5 +38,4 @@
 
 ## GarageBand
 
-## Obsidian
 
