@@ -22,11 +22,19 @@ This is a plugin that helps managing your code. It is simple to use, you don't h
 
 # GitHub
 
+Because GitHub is so widely used I think it is a very good idea to integrate this tool early on in your game development journey. It is not only a version control system but also a place to share your files with others.
+
 ## Project
+
+This is mainly used for a [Kanban board](https://en.wikipedia.org/wiki/Kanban_(development)) for the development issues or tasks. Since I use it as a solo developer I simplified it for my needs. 
 
 ## Time tracking
 
+I will try to use some of the projects functionalities offered by GitHub to keep track of the time planned and actually used to complete the steps / issues of the project.
+
 ## Wiki
+
+Beside the Readme.md of the GitHub repository a wiki is a more detailed documentation of the development project. It can only be used when the repository is set to public.
 
 # Moho
 
@@ -43,6 +51,8 @@ This is a plugin that helps managing your code. It is simple to use, you don't h
 ## Xcode and keychain access
 
 ## imgur
+
+This is just a space to store screenshots and other images that I use for the project documentation.
 
 ## EZAudioCut
 
