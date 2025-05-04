@@ -48,11 +48,15 @@ Beside the Readme.md of the GitHub repository a wiki is a more detailed document
 
 # Other Tools
 
-## Xcode and keychain access
-
 ## imgur
 
 This is just a space to store screenshots and other images that I use for the project documentation.
+
+## Xcode and keychain access
+
+To deploy an executable game that is playable on a Mac you have to follow some security rules. Your code has to be signed with an Apple developer account id. You get this on the Apple developer website.
+
+As an additional step you can notarize your game by uploading it to Apple and let them check that it doesn't contain any harmful parts of code.
 
 ## EZAudioCut
 
