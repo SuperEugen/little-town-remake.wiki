@@ -38,6 +38,8 @@ Beside the Readme.md of the GitHub repository a wiki is a more detailed document
 
 # Moho
 
+Moho is an animation program available on Mac and PC. There are 2 versions, Debut and Pro. I use the Pro version 14.4. You draw everything using vectors and can apply brush styles to your strokes. In the end I export every drawing and every animation to PNG sequences. An alternative for me would be Affinity Designer. Moho has the advantage to let you create animations using several techniques, Frame by Frame, Motion Graphics, Skeletal Animations and Mesh deform Animation and any combination of these.
+
 ## Bitmap vs Vector
 
 ## Frame by Frame animation
@@ -46,13 +48,15 @@ Beside the Readme.md of the GitHub repository a wiki is a more detailed document
 
 ## Skeletal or Bone animation
 
+## Mesh deformation animation
+
 # Other Tools
 
 ## imgur
 
 This is just a space to store screenshots and other images that I use for the project documentation.
 
-## Xcode and keychain access
+## Apple Developer Website and keychain access
 
 To deploy an executable game that is playable on a Mac you have to follow some security rules. Your code has to be signed with an Apple developer account id. You get this on the Apple developer website. It is all handled by certificate files that have your name in it and a specific task you can do with them. You download these certificates from your Apple developer website account and store them in your keychain on your Mac. These certificates are identified by their name in the keychain and you have to put this name into the corresponding property field when you want to export your game in Godot. Without following this procedure you can only run the game within the Godot game engine itself, not as a standalone app.
 
@@ -64,4 +68,4 @@ I use EZAudioCut instead of the build in iPhone audio recorder because this app 
 
 ## GarageBand
 
-
+To create some background music and short music clips I use GarageBand and standard Apple Loops. The background music is less than 3 minutes in length, the short clips only 20 seconds. Everything is converted to OGG file format using VLC.
