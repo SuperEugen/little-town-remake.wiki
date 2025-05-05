@@ -54,11 +54,13 @@ This is just a space to store screenshots and other images that I use for the pr
 
 ## Xcode and keychain access
 
-To deploy an executable game that is playable on a Mac you have to follow some security rules. Your code has to be signed with an Apple developer account id. You get this on the Apple developer website.
+To deploy an executable game that is playable on a Mac you have to follow some security rules. Your code has to be signed with an Apple developer account id. You get this on the Apple developer website. It is all handled by certificate files that have your name in it and a specific task you can do with them. You download these certificates from your Apple developer website account and store them in your keychain on your Mac. These certificates are identified by their name in the keychain and you have to put this name into the corresponding property field when you want to export your game in Godot. Without following this procedure you can only run the game within the Godot game engine itself, not as a standalone app.
 
 As an additional step you can notarize your game by uploading it to Apple and let them check that it doesn't contain any harmful parts of code.
 
 ## EZAudioCut
+
+I use EZAudioCut instead of the build in iPhone audio recorder because this app can adjust the volume of clips. Using an iPhone makes it easy to transfer the recordings to the Mac. I record in WAV format.
 
 ## GarageBand
 
