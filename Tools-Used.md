@@ -38,7 +38,7 @@ Beside the Readme.md of the GitHub repository a wiki is a more detailed document
 
 # Moho
 
-Moho is an animation program available on Mac and PC. There are 2 versions, Debut and Pro. I use the Pro version 14.4. You draw everything using vectors and can apply brushes to your strokes. In the end I export every drawing and every animation to PNG sequences. An alternative to me would be to use Affinity Designer. Moho has the advantage to let you create animations using several techniques, Frame by Frame, Motion Graphics, Skeletal Animations and Mesh deform Animation and any combination of these. It is possible to do the animations completely in Godot using just separated parts of your images, i.e. body, arms and legs as separate objects.
+Moho is an animation program available on Mac and PC. There are 2 versions, Debut and Pro. I use the Pro version 14.4. You draw everything using vectors and can apply brushes to your strokes. In the end I export every drawing and every animation to PNG sequences. An alternative to me would be to use Affinity Designer. Moho has the advantage to let you create animations using several techniques, Frame by Frame, Motion Graphics, Skeletal Animations and Mesh deform Animation and any combination of these. One more advantage of Moho is that you can animate on the vector level of the images. I.e. you can move vector points and not only the mesh of the bitmap image. It is possible to do the animations completely in Godot using just separated parts of your images, i.e. body, arms and legs as separate objects.
 
 ## Bitmap vs Vector
 
