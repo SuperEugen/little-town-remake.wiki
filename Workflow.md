@@ -1,3 +1,5 @@
+# Ideation
+
 # Planning
 
 # Programming
