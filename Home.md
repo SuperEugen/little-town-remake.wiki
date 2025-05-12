@@ -1,6 +1,6 @@
 # Introduction
 
-Here I describe my workflow as a hobbyist and solo developer to create a computer game. I cover the steps from planning to programming to creating visual assets and music and sound. Since I am a beginner I followed along a tutorial. I changed the code a bit and instead of using provided assets I recreated all assets with my own tools.
+Here I describe my workflow as a hobbyist and solo developer to create a computer game. I cover the steps from planning to programming to creating visual assets and music and sound. Since I am a beginner I followed along a tutorial. I changed the code a bit and instead of using provided assets I recreated most of the assets with my own tools.
 
 I work on a Mac.
 
